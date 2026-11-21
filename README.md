@@ -1,179 +1,176 @@
-# 🧠 Smart Storage Cleaner AI: Comprehensive Clean-Sweep Ecosystem
+# Smart Storage Cleaner AI
 
-**Smart Storage Cleaner AI** is an enterprise-grade, privacy-first, on-device storage optimization and monetization ecosystem for Android. Built with a unified design ethos based on our premium **Organic Obsidian Cyberpunk** theme, this platform delivers complete client-to-server capability.
+A privacy-conscious Android storage-cleaning project with a Kotlin/Jetpack Compose client, an Express backend, and a React administration dashboard.
 
-![Project Status: Inactive](https://www.repostatus.org/badges/latest/inactive.svg)
+> **Project status:** In development. Features and setup details may change as the application evolves.
 
----
+## Overview
 
-## 🏛 Architecture Overview
+Smart Storage Cleaner brings together three components:
 
-```text
-    ┌────────────────────────────────────────────────────────┐
-    │              📊 React Admin Dashboard (Vite)            │
-    │     - Live User Auditing      - Recharts Telemetry      │
-    │     - Firebase Admin Auth     - Executive Insights      │
-    └───────────────┬────────────────────────┬───────────────┘
-                    │ JWT Auth               │ HTTPS Sync
-                    ▼                        ▼
-    ┌────────────────────────────────────────────────────────┐
-    │             ⚡ Backend REST API (Node.js/Express)      │
-    │     - MongoDB (Mongoose) DB    - Gemini 3.5 AI Engine  │
-    │     - Scan Session Analyzer    - Storage Recommendations│
-    └────────────────────────────────────────▲───────────────┘
-                                             │ REST API
-                                             │
-    ┌────────────────────────────────────────┴───────────────┐
-    │             📱 Jetpack Compose Android Client          │
-    │     - Room DB: Photo Embeds    - Jetpack Navigation    │
-    │     - WorkManager Scheduler    - TFLite Model          │
-    └────────────────────────────────────────────────────────┘
-```
+- **Android app (`app/`)** — native Android experience built with Kotlin and Jetpack Compose, with local persistence and background-work support.
+- **Backend (`backend/`)** — Node.js and Express REST API using MongoDB for application data and service integrations.
+- **Admin dashboard (`dashboard/`)** — React, TypeScript, and Vite interface for administrative views and application telemetry.
 
----
+The intended design emphasizes local-first storage workflows, clear user controls, and a consistent dark visual identity.
 
-## 📂 Project Structure
+## Architecture
 
 ```text
-├── app/                  # Module 1: Native Android Application
-│   ├── src/main/java/com/example/
-│   │   ├── data/         # Repositories (Auth, PhotoCleaner, Settings)
-│   │   ├── database/     # Room DB (AppDatabase, PhotoEmbedding)
-│   │   ├── ui/           # Jetpack Compose Screens, Theme, Navigation
-│   │   ├── viewmodel/    # MVVM Architecture ViewModels
-│   │   ├── work/         # AutoCleanWorker for background sweeping
-│   │   └── network/      # API Clients
-│   └── src/main/assets/  # Contains mobilenet_v3.tflite model
-│
-├── backend/              # Module 2: Administrative Express Server
-│   ├── models/           # Mongoose Schemas (User, ScanSession, CleanupLog)
-│   ├── routes/           # API endpoints (auth, scan, cleanup, billing)
-│   ├── middleware/       # JWT Auth and Rate Limiter
-│   ├── tests/            # Integration and Unit Tests
-│   └── server.js         # Entry point connecting to MongoDB
-│
-└── dashboard/            # Module 3: Executive React Administration Board
-    ├── src/pages/        # React Views (Overview, Users, Subscriptions, Funnel)
-    ├── src/App.tsx       # Main routing and Sidebar layout
-    ├── src/firebase.ts   # Firebase Authentication configuration
-    └── vite.config.ts    # Vite bundler settings
+┌──────────────────────────┐
+│  React Admin Dashboard   │
+│  Vite · TypeScript       │
+└────────────┬─────────────┘
+             │ HTTPS / REST
+             ▼
+┌──────────────────────────┐
+│  Express Backend         │
+│  Node.js · MongoDB       │
+│  Authentication / APIs  │
+└────────────▲─────────────┘
+             │ HTTPS / REST
+             │
+┌────────────┴─────────────┐
+│  Android Client          │
+│  Kotlin · Compose        │
+│  Room · WorkManager      │
+└──────────────────────────┘
 ```
 
----
+## Repository layout
 
-## 🎨 Visual Identity & Premium Aesthetics
+```text
+.
+├── app/                    # Native Android application
+│   └── src/main/
+│       ├── java/           # Kotlin application source
+│       └── assets/         # Application assets and ML models
+├── backend/                # Express API
+│   ├── middleware/         # Request middleware
+│   ├── models/             # MongoDB/Mongoose models
+│   ├── routes/              # API routes
+│   └── tests/              # Backend tests
+└── dashboard/              # React administration dashboard
+    └── src/                # Dashboard source
+```
 
-The system rejects traditional flat, boring layouts in favor of an **Organic Obsidian Dark Theme** tailored for elite high-contrast scanning and balanced negative space:
+Directory contents can vary by branch; inspect the relevant module for its current implementation.
 
-| Accent Color | Hex Value | Semantic Usage |
-| :--- | :--- | :--- |
-| **Obsidian Black Base** | `#0F110E` | High-comfort, eye-safe canvas dark background |
-| **Sage Leaf Green** | `#B2D183` | Main call-to-actions, successful cleanup status gauges, micro-success badges |
-| **Sprout Lime** | `#D6E6B0` | High-mid contrast segment cards, system bounds metrics, secondary active headers |
-| **Electric Pink Neon** | `#FF60BA` | Exclusive VIP premium indicators, high-speed AI mode, pro upgrade packages |
-| **Muted Forest Matte** | `#1E211D` | Interactive card surfaces, border strokes, and segment background matrices |
+## Technology
 
----
+| Component | Main technologies |
+| --- | --- |
+| Android | Kotlin, Jetpack Compose, Room, WorkManager |
+| Backend | Node.js, Express, MongoDB/Mongoose |
+| Dashboard | React, TypeScript, Vite |
+| AI / image analysis | Google Generative AI and TensorFlow Lite integrations |
 
-## 📱 Module 1: The Native Android Application (`/app`)
+## Getting started
 
-Built with **Jetpack Compose (Material 3)**, modern Kotlin-first guidelines, and local persistence tools.
+The three components are developed and run independently. Install the toolchains required for the component you intend to work on.
 
-### 🔋 Elite Capabilities
-*   **Smart Similarity Vector Indexer**: Combines decimal hash indices (`dHash`) with a simulated `1024-float` embedding model via TensorFlow Lite to group visual lookalikes. Data is stored securely in a local **Room Database** (`PhotoEmbedding`).
-*   **Flexible Work Scheduler**: Restricts automatic background cleanups to active Wi-Fi networks and charging slots to protect battery and cell-data usage using **WorkManager** (`AutoCleanWorker.kt`). Clears old APKs and app caches automatically.
-*   **Type-Safe Navigation Compose**: Uses decoupled navigation constants for robust transitions across `HOME`, `DUPLICATES`, `JUNK_CLEANER`, and `PAYWALL` screens.
+### 1. Backend
 
-### ⚙️ Quick Start (Android Local Build)
-1.  **Configure API Keys Securely**: Enter variables into the secure **Secrets panel in AI Studio** or update your `.env` file in the root:
-    ```ini
-    API_BASE_URL="https://your-express-endpoint.com"
-    ```
-2.  **Build Debug App**: Execute compilation using your local Gradle installation:
-    ```bash
-    gradle assembleDebug
-    ```
-    The compiled package will be available under:  
-    `/app/build/outputs/apk/debug/app-debug.apk`.
+1. Open a terminal in the backend directory.
+2. Create a `.env` file using the variables required by the backend:
 
----
+```ini
+PORT=3000
+MONGODB_URI=mongodb://localhost:27017/smart_cleaner
+JWT_SECRET=replace_with_a_long_random_secret
+ADMIN_SECRET_KEY=replace_with_a_secure_admin_secret
+GEMINI_API_KEY=your_gemini_api_key
+```
 
-## ⚡ Module 2: Administrative Express Server (`/backend`)
+3. Install dependencies and start the server:
 
-High-performance Express.js server interfacing with MongoDB database adapters and Google Play Billing APIs.
+```bash
+cd backend
+npm install
+npm start
+```
 
-### 🔋 Core Features
-*   **Gemini AI Recommendations**: Integrates with the **Google Generative AI (Gemini 3.5 Flash)** to analyze storage Scan Sessions and produce tailored, actionable advice for users on what to delete first.
-*   **Single-Step Firebase Synchronization**: Validates secure Google OIDC credentials, registers user profiles within Mongo, and issues custom application JWTs (`auth.js`).
-*   **Privacy-First Purge Engine**: Deletes user accounts and cascades deleted data (cleanup logs, subscription records, search snapshots) in compliance with Google Play Store GDPR policies.
+Use the scripts declared in `backend/package.json` if they differ from these commands.
 
-### ⚙️ Quick Start (Local Backend Running)
-1.  **Configure local variables**: Set up `/backend/.env`:
-    ```ini
-    PORT=3000
-    MONGODB_URI="mongodb://localhost:27017/smart_cleaner"
-    JWT_SECRET="your_highly_secure_signing_secret"
-    ADMIN_SECRET_KEY="highly_secure_admin_bypass_token"
-    GEMINI_API_KEY="your_gemini_api_key_here"
-    ```
-2.  **Install dependencies and run**:
-    ```bash
-    cd backend
-    npm install
-    npm start
-    ```
+### 2. Dashboard
 
----
+Create `dashboard/.env` and set the backend URL and the required dashboard configuration:
 
-## 📊 Module 3: Executive React Administration Board (`/dashboard`)
+```ini
+VITE_API_URL=http://localhost:3000
+VITE_ADMIN_SECRET_KEY=replace_with_a_secure_admin_secret
+```
 
-A fast, highly integrated React 18 dashboard styled with Tailwind CSS, TypeScript, and Lucide Icons.
+Then run:
 
-### 🔋 Core Features
-*   **Analytical Overview Control**: Leverages **Recharts** to plot Area Charts (Signups vs Cleanups), Pie Charts (Revenue Mix), and Bar Charts (Daily Sweeping Composition).
-*   **Secure Administration**: Secures the executive panel via Firebase Authentication, ensuring only verified administrators can view Live Telemetry and edit user states.
-*   **Dynamic User Registry Manager**: Directly queries MongoDB to search registered accounts, review storage statistics, and toggle individual entitlements.
+```bash
+cd dashboard
+npm install
+npm run dev
+```
 
-### ⚙️ Quick Start (Dashboard Dev Mode)
-1.  **Enter Environment Parameters**: Create `/dashboard/.env`:
-    ```ini
-    VITE_API_URL="http://localhost:3000"
-    VITE_ADMIN_SECRET_KEY="highly_secure_admin_bypass_token"
-    ```
-2.  **Initialize Node server**:
-    ```bash
-    cd dashboard
-    npm install
-    npm run dev
-    ```
+Vite prints the local development URL in the terminal.
 
----
+### 3. Android app
 
-## 🧪 Verified Assurance Platform
+Open the repository in Android Studio with a compatible Android SDK and Gradle setup. Configure the backend base URL using the app's current configuration mechanism, then build the debug variant:
 
-The Android application is paired with a comprehensive JVM unit testing environment:
+```bash
+gradle assembleDebug
+```
 
-*   **Robolectric**: Exercises Compose states, ViewModel actions, and Navigation backstack transitions locally on the JVM without requiring slow emulator loads.
-*   **Roborazzi**: Takes, stores, and compares exact pixel-precision screenshots of UI components to capture any regressions early.
+The APK is normally produced at:
 
-### Diagnostic Testing Commands
-Runs standard behaviors and ViewModel assertions:
+```text
+app/build/outputs/apk/debug/app-debug.apk
+```
+
+The exact build requirements are determined by the Gradle wrapper and Android Gradle Plugin versions in the repository.
+
+## Testing
+
+Run the Android local unit-test task:
+
 ```bash
 gradle :app:testDebugUnitTest
 ```
 
-Verify current screen visuals against baseline snapshots (Roborazzi):
+Where Roborazzi is configured, verify screenshot tests with:
+
 ```bash
 gradle :app:verifyRoborazziDebug
 ```
 
----
+For backend and dashboard tests, inspect each module's `package.json` and run its declared test script. Test availability depends on the current branch and installed dependencies.
 
-## 💡 Benign System Log Notes
+## Configuration and security
 
-During live deployment and updates within the Streaming Android environment, you might notice the following log output in Logcat:
-```text
-E/InputDispatcher: channel '...' ~ Channel is unrecoverably broken and will be disposed!
-```
-**What does this represent?**  
-This is a standard, benign notice printed by the native Android Input Manager whenever an application is forcefully closed or replaced. Because Google AI Studio terminates the active background process to hot-swap a newly compiled APK, the system window channel disconnects. It is **NOT** an application crash or memory leak; you can safely overlook it during rapid iterative development!
+- Do not commit API keys, signing secrets, database credentials, or production tokens.
+- Keep real secrets in local environment files and ensure those files are excluded by Git.
+- Use distinct, strong values for JWT and administrative secrets.
+- Configure production services over HTTPS and restrict administrative endpoints to authorized users.
+- Treat sample values in this README as placeholders; replace them before running any deployment.
+
+## Visual identity
+
+The interface uses an Organic Obsidian-inspired dark palette:
+
+| Color | Hex | Intended use |
+| --- | --- | --- |
+| Obsidian | `#0F110E` | Primary background |
+| Sage | `#B2D183` | Primary accent |
+| Sprout lime | `#D6E6B0` | Secondary accent |
+| Electric pink | `#FF60BA` | Premium accent |
+| Forest matte | `#1E211D` | Cards and surfaces |
+
+## Contributing
+
+1. Create a focused branch for your change.
+2. Keep changes within the relevant module when possible.
+3. Add or update tests for behavior changes.
+4. Never include credentials or private user data in commits.
+5. Describe the change and any setup impact in your pull request.
+
+## License
+
+No license is specified in this README. Check the repository for a license file before redistributing or reusing the project.
