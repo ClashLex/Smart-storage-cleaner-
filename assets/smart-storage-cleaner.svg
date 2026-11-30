@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 460" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Storage Cleaner AI</title>
+  <desc id="desc">A glowing sage-green storage shield with a cleaning sparkle, alongside the Smart Storage Cleaner AI wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171E17"/>
+      <stop offset=".55" stop-color="#0F110E"/>
+      <stop offset="1" stop-color="#101A17"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D6E6B0"/>
+      <stop offset=".55" stop-color="#B2D183"/>
+      <stop offset="1" stop-color="#78A65B"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B2D183"/>
+      <stop offset="1" stop-color="#D6E6B0"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF60BA"/>
+      <stop offset="1" stop-color="#A98AFB"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#B2D183" stop-opacity=".20"/>
+      <stop offset=".62" stop-color="#B2D183" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#B2D183" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#B2D183" opacity=".13"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="460" rx="34" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1438" height="458" rx="33" fill="none" stroke="#B2D183" stroke-opacity=".20" stroke-width="2"/>
+  <rect x="860" y="1" width="579" height="458" rx="32" fill="url(#dots)" opacity=".65"/>
+  <circle cx="240" cy="230" r="230" fill="url(#halo)"/>
+  <circle cx="1210" cy="70" r="180" fill="#3B82F6" opacity=".035" filter="url(#soft)"/>
+  <path d="M0 374 C250 318 395 480 680 420 S1110 330 1440 390" fill="none" stroke="#B2D183" stroke-opacity=".08" stroke-width="2"/>
+  <path d="M0 400 C260 344 410 500 710 444 S1130 360 1440 420" fill="none" stroke="#D6E6B0" stroke-opacity=".06" stroke-width="1.5"/>
+
+  <g transform="translate(238 220)">
+    <circle r="151" fill="#111812" stroke="#B2D183" stroke-opacity=".12" stroke-width="1.5"/>
+    <circle r="133" fill="none" stroke="url(#sage)" stroke-opacity=".48" stroke-width="2.5" stroke-dasharray="150 24 44 18"/>
+    <circle r="117" fill="none" stroke="#D6E6B0" stroke-opacity=".12" stroke-width="1.5"/>
+    <path d="M-150 -26 A152 152 0 0 1 -60 -137" fill="none" stroke="#D6E6B0" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+    <path d="M104 104 A150 150 0 0 1 147 36" fill="none" stroke="#FF60BA" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="-120" cy="-95" r="4" fill="#D6E6B0"/>
+    <circle cx="126" cy="78" r="4" fill="#FF60BA"/>
+
+    <path d="M0 -84 C39 -84 70 -67 83 -57 V8 C83 51 46 82 0 99 C-46 82 -83 51 -83 8 V-57 C-70 -67 -39 -84 0 -84Z"
+          fill="#172019" stroke="url(#sage)" stroke-width="3.5"/>
+    <path d="M0 -70 C31 -70 56 -58 67 -50 V7 C67 41 38 65 0 80 C-38 65 -67 41 -67 7 V-50 C-56 -58 -31 -70 0 -70Z"
+          fill="none" stroke="#D6E6B0" stroke-opacity=".13" stroke-width="1.5"/>
+
+    <g transform="translate(0 2)">
+      <path d="M-43 -28 C-43 -42 43 -42 43 -28 V30 C43 44 -43 44 -43 30Z" fill="#202B20" stroke="#B2D183" stroke-width="2.8"/>
+      <ellipse cx="0" cy="-28" rx="43" ry="14" fill="#2B3A27" stroke="#D6E6B0" stroke-width="2.8"/>
+      <path d="M-43 -1 C-43 17 43 17 43 -1" fill="none" stroke="#B2D183" stroke-width="2.5"/>
+      <path d="M-43 24 C-43 42 43 42 43 24" fill="none" stroke="#B2D183" stroke-width="2.5"/>
+      <circle cx="-25" cy="-28" r="4" fill="#D6E6B0"/>
+      <circle cx="-25" cy="0" r="4" fill="#B2D183"/>
+      <circle cx="-25" cy="27" r="4" fill="#B2D183"/>
+      <path d="M-8 -28 H27 M-8 0 H27 M-8 27 H27" stroke="#D6E6B0" stroke-opacity=".72" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <g transform="translate(67 -76)" filter="url(#glow)">
+      <path d="M0 -23 L6 -6 L23 0 L6 6 L0 23 L-6 6 L-23 0 L-6 -6Z" fill="url(#mint)"/>
+      <circle r="4" fill="#FFFFFF"/>
+    </g>
+    <g transform="translate(-63 80)">
+      <circle r="22" fill="#172019" stroke="#B2D183" stroke-width="2.5"/>
+      <path d="M-10 0 L-3 7 L11 -9" fill="none" stroke="#D6E6B0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <g transform="translate(475 0)">
+    <text x="0" y="150" fill="#B2D183" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700" letter-spacing="5">YOUR DEVICE. YOUR SPACE.</text>
+    <text x="0" y="232" fill="#F1F5E9" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="62" font-weight="750" letter-spacing="-2">SMART STORAGE</text>
+    <text x="0" y="302" fill="url(#mint)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="62" font-weight="750" letter-spacing="-2">CLEANER <tspan fill="#FF60BA">AI</tspan></text>
+    <text x="2" y="352" fill="#C4CCBD" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="450">Intelligent scans. Thoughtful cleanup. Total control.</text>
+    <g transform="translate(0 398)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">
+      <rect x="0" y="-19" width="178" height="34" rx="17" fill="#B2D183" fill-opacity=".10" stroke="#B2D183" stroke-opacity=".35"/>
+      <circle cx="17" cy="-2" r="4" fill="#B2D183"/>
+      <text x="30" y="2" fill="#D6E6B0">ON-DEVICE SCANS</text>
+      <rect x="194" y="-19" width="156" height="34" rx="17" fill="#3B82F6" fill-opacity=".10" stroke="#7CAAF7" stroke-opacity=".30"/>
+      <circle cx="211" cy="-2" r="4" fill="#7CAAF7"/>
+      <text x="224" y="2" fill="#B9D2FA">SMART INSIGHTS</text>
+      <rect x="366" y="-19" width="145" height="34" rx="17" fill="#FF60BA" fill-opacity=".08" stroke="#FF60BA" stroke-opacity=".30"/>
+      <circle cx="383" cy="-2" r="4" fill="#FF60BA"/>
+      <text x="396" y="2" fill="#FFC1E3">SECURE SYNC</text>
+    </g>
+  </g>
+</svg>
