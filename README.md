@@ -1,7 +1,7 @@
 # Smart Storage Cleaner AI
 
 <p align="center">
-  <img src="assets/smart-storage-cleaner.svg" alt="Smart Storage Cleaner AI — intelligent scans, thoughtful cleanup, and total control." width="100%" />
+  <img src="assets/smart-storage-cleaner.gif" alt="Smart Storage Cleaner AI — intelligent scans, thoughtful cleanup, and total control." width="100%" />
 </p>
 
 
