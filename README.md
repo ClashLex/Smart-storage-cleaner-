@@ -1,5 +1,10 @@
 # Smart Storage Cleaner AI
 
+<p align="center">
+  <img src="assets/smart-storage-cleaner.svg" alt="Smart Storage Cleaner AI — intelligent scans, thoughtful cleanup, and total control." width="100%" />
+</p>
+
+
 A privacy-conscious Android storage-cleaning project with a Kotlin/Jetpack Compose client, an Express backend, and a React administration dashboard.
 
 > **Project status:** In development. Features and setup details may change as the application evolves.
