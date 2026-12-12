@@ -1,10 +1,11 @@
-name: Render architecture diagram
+name: Render architecture diagrams
 
 on:
   push:
     branches: [main]
     paths:
       - "assets/architecture.mmd"
+      - "assets/architecture2.mmd"
       - "scripts/render-architecture.mjs"
       - ".github/workflows/render-architecture.yml"
   workflow_dispatch:
@@ -29,11 +30,11 @@ jobs:
       - name: Install Pele
         run: npm install --no-save --package-lock=false pele
 
-      - name: Render Mermaid source to SVG
+      - name: Render Mermaid sources to SVG
         run: node scripts/render-architecture.mjs
 
-      - name: Commit generated SVG
+      - name: Commit generated SVGs
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "docs: render architecture diagram with Pele"
-          file_pattern: assets/architecture.svg
+          commit_message: "docs: render architecture diagrams with Pele"
+          file_pattern: "assets/architecture.svg assets/architecture2.svg"
