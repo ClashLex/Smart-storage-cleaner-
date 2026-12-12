@@ -21,7 +21,7 @@ The intended design emphasizes local-first storage workflows, clear user control
 
 ## Architecture
 
-The diagram below shows how the Android client, backend, and admin dashboard relate. Pelé is included as a small illustrative example node in the Mermaid flow, separate from the application's technical services.
+The diagram below describes the application's three main components. It is written in Mermaid syntax and can be rendered as an SVG with [Pele](https://github.com/obsidianmd/pele), a small synchronous Mermaid-to-SVG renderer with no runtime dependencies. Pele targets Mermaid 12.1.0 syntax and supports theme styling through CSS variables.
 
 ```mermaid
 flowchart TB
@@ -34,16 +34,54 @@ flowchart TB
 
     Android <-->|"HTTPS / REST"| Backend
     Admin <-->|"HTTPS / REST"| Backend
-
-    Pele["Pelé<br/>Illustrative example"] -. "example reference" .-> Admin
-
-    classDef client fill:#1E211D,stroke:#B2D183,color:#D6E6B0
-    classDef service fill:#0F110E,stroke:#FF60BA,color:#FFFFFF
-    classDef example fill:#1E211D,stroke:#D6E6B0,color:#D6E6B0,stroke-dasharray: 4 3
-    class Android,Admin client
-    class Backend service
-    class Pele example
 ```
+
+### Rendering Mermaid diagrams with Pele
+
+Pele can render Mermaid source into SVG without bringing in Mermaid.js:
+
+```bash
+npm install pele
+```
+
+For example, in a JavaScript application:
+
+```javascript
+import { render } from 'pele';
+
+const diagram = `flowchart LR
+  Android[Android Client] -->|HTTPS / REST| Backend[Express Backend]
+  Dashboard[React Dashboard] -->|HTTPS / REST| Backend
+`;
+
+const { svg } = render(diagram);
+document.querySelector('#architecture-diagram').innerHTML = svg;
+```
+
+Add the target element to the page:
+
+```html
+<div id="architecture-diagram"></div>
+```
+
+Pele's appearance can be themed with CSS custom properties:
+
+```css
+#architecture-diagram {
+  --pele-bg: #0F110E;
+  --pele-fg: #D6E6B0;
+  --pele-muted: #B2D183;
+  --pele-line: #B2D183;
+  --pele-surface: #1E211D;
+  --pele-surface-alt: #252922;
+  --pele-border: #46513A;
+  --pele-accent: #FF60BA;
+  --pele-font: sans-serif;
+  --pele-radius: 8px;
+}
+```
+
+This documents an optional rendering approach; Pele is not listed as an application dependency unless it is separately added to a project module.
 
 ## Repository layout
 
