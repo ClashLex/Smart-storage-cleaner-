@@ -55,7 +55,7 @@ async function renderStandard() {
 }
 
 function wildOverlay() {
-  return String.raw\`<defs>
+  return String.raw`<defs>
   <linearGradient id="a2-bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0%" stop-color="#080C0A"/>
     <stop offset="48%" stop-color="#151C16"/>
@@ -128,8 +128,8 @@ function wildOverlay() {
   <circle cx="93%" cy="82%" r="3.5"/><circle cx="93%" cy="82%" r="12"/>
 </g>
 <g fill="none" stroke="#FF78CE" stroke-opacity=".22" stroke-width="1.5">
-  <path d="M6% 100% A28% 28% 0 0 1 34% 72%"/>
-  <path d="M94% 0 A28% 28% 0 0 1 66% 28%"/>
+  <path d="M0 1000 A280 280 0 0 1 280 720"/>
+  <path d="M940 0 A280 280 0 0 1 660 280"/>
   <circle cx="88%" cy="13%" r="5%"/>
   <circle cx="88%" cy="13%" r="7.5%" stroke-dasharray="2 8"/>
 </g>
@@ -143,7 +143,7 @@ function wildOverlay() {
   <circle cx="17%" cy="7%" r="1.5"/><circle cx="43%" cy="3%" r="1"/><circle cx="78%" cy="6%" r="1.3"/>
   <circle cx="95%" cy="31%" r="1.5"/><circle cx="4%" cy="61%" r="1.2"/><circle cx="96%" cy="62%" r="1"/>
   <circle cx="23%" cy="94%" r="1.3"/><circle cx="69%" cy="96%" r="1.2"/>
-</g>\`;
+</g>`;
 }
 
 async function renderWild() {
