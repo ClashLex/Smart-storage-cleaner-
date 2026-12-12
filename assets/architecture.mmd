@@ -1,0 +1,10 @@
+flowchart TB
+    subgraph Clients["Client layer"]
+        Android["Android Client<br/>Kotlin · Jetpack Compose<br/>Room · WorkManager"]
+        Admin["React Admin Dashboard<br/>Vite · TypeScript"]
+    end
+
+    Backend["Express Backend<br/>Node.js · MongoDB<br/>Authentication · REST APIs"]
+
+    Android <-->|"HTTPS / REST"| Backend
+    Admin <-->|"HTTPS / REST"| Backend
