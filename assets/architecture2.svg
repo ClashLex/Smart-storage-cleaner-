@@ -1,0 +1,89 @@
+<svg class="ssc-architecture2" role="img" aria-label="Smart Storage Cleaner architecture two, a neon circuit constellation diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1809 691" width="1809" height="691" style="max-width:100%;height:auto;--_bg:var(--pele-bg,#fff);--_fg:var(--pele-fg,#1f1f1f);--_m:var(--pele-muted,#6e6e6e);--_l:var(--pele-line,#1f1f1f);--_s:var(--pele-surface,#f3f3f3);--_a:var(--pele-surface-alt,#e6e6e6);--_b:var(--pele-border,#8a8a8a);--_c:var(--pele-accent,#5b7bd5);color:var(--_fg);--_r:var(--pele-radius,4px);--_fm:var(--pele-font-mono,monospace);font:16px sans-serif;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;font-family:var(--pele-font,sans-serif);--pele-bg:#0F110E;--pele-fg:#D6E6B0;--pele-muted:#B2D183;--pele-line:#B2D183;--pele-surface:#1E211D;--pele-surface-alt:#252922;--pele-border:#46513A;--pele-accent:#FF60BA;--pele-font:sans-serif;--pele-radius:8px" fill="var(--_fg)" aria-roledescription="flowchart"><defs>
+  <linearGradient id="a2-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#080C0A"/>
+    <stop offset="48%" stop-color="#151C16"/>
+    <stop offset="100%" stop-color="#100D17"/>
+  </linearGradient>
+  <linearGradient id="a2-panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#273527" stop-opacity=".93"/>
+    <stop offset="55%" stop-color="#161F1B" stop-opacity=".96"/>
+    <stop offset="100%" stop-color="#251629" stop-opacity=".94"/>
+  </linearGradient>
+  <linearGradient id="a2-node" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#293D2A"/>
+    <stop offset="50%" stop-color="#17241F"/>
+    <stop offset="100%" stop-color="#302039"/>
+  </linearGradient>
+  <linearGradient id="a2-flow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#B9FF68"/>
+    <stop offset="48%" stop-color="#65E6C2"/>
+    <stop offset="100%" stop-color="#FF72C7"/>
+  </linearGradient>
+  <linearGradient id="a2-type" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#E6FFAF"/>
+    <stop offset="55%" stop-color="#8DF2D2"/>
+    <stop offset="100%" stop-color="#FF8AD1"/>
+  </linearGradient>
+  <radialGradient id="a2-aura">
+    <stop offset="0%" stop-color="#B7FF70" stop-opacity=".23"/>
+    <stop offset="60%" stop-color="#68E4C0" stop-opacity=".07"/>
+    <stop offset="100%" stop-color="#68E4C0" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="a2-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M26 0H0V26" fill="none" stroke="#9BCC8B" stroke-opacity=".10" stroke-width=".65"/>
+    <circle cx="0" cy="0" r="1.15" fill="#D6FF9B" fill-opacity=".22"/>
+  </pattern>
+  <filter id="a2-glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3.5" result="blur"/>
+    <feColorMatrix in="blur" type="matrix" values="0 0 0 0 .48  0 0 0 0 .95  0 0 0 0 .55  0 0 0 .8 0" result="tint"/>
+    <feMerge><feMergeNode in="tint"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="a2-pink-glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="2.8" result="blur"/>
+    <feFlood flood-color="#FF65C8" flood-opacity=".8"/>
+    <feComposite in2="blur" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <style>
+    .ssc-architecture2 .pele-cluster rect{fill:url(#a2-panel)!important;stroke:#83B77B!important;stroke-width:1.5;stroke-dasharray:7 4;filter:url(#a2-glow)}
+    .ssc-architecture2 .pele-cluster-label{fill:#DFFFAB!important;font-weight:800;letter-spacing:2px}
+    .ssc-architecture2 .pele-node rect,.ssc-architecture2 .pele-node polygon,.ssc-architecture2 .pele-node path{fill:url(#a2-node)!important;stroke:#B4F77A!important;stroke-width:1.8;filter:url(#a2-glow)}
+    .ssc-architecture2 .pele-node text{fill:#F1FFD9!important;font-weight:650;letter-spacing:.25px}
+    .ssc-architecture2 .pele-edge path:not(.pele-marker){stroke:url(#a2-flow)!important;stroke-width:2.35;filter:url(#a2-glow)}
+    .ssc-architecture2 .pele-marker{fill:#FF7ACB!important;stroke:#FF7ACB!important;filter:url(#a2-pink-glow)}
+    .ssc-architecture2 .pele-edge-label rect{fill:#101711!important;stroke:#E77BCB!important;stroke-width:1.25;filter:url(#a2-pink-glow)}
+    .ssc-architecture2 .pele-edge-label text{fill:#F5FFD9!important;font-weight:800;letter-spacing:.7px}
+    .ssc-architecture2 .pele-label{paint-order:stroke;stroke:#101711;stroke-width:.35px}
+    .a2-hud{font-family:ui-monospace,monospace;letter-spacing:2.4px;fill:#B8E98B}
+    .a2-hud-pink{fill:#FF83CF}
+  </style>
+</defs>
+<rect x="0" y="0" width="100%" height="100%" fill="url(#a2-bg)"/>
+<rect x="0" y="0" width="100%" height="100%" fill="url(#a2-grid)"/>
+<ellipse cx="15%" cy="14%" rx="28%" ry="34%" fill="url(#a2-aura)"/>
+<ellipse cx="88%" cy="87%" rx="32%" ry="35%" fill="url(#a2-aura)"/>
+<g fill="none" stroke="#A5E77A" stroke-opacity=".24" stroke-width="1.2">
+  <path d="M0 62H34L49 47H108M0 74H24L40 58H82"/>
+  <path d="M100% 42H94%L91% 57H84%"/>
+  <path d="M0 88H23L39 104H62"/>
+  <path d="M100% 79H96%L91% 94H86%"/>
+  <circle cx="7%" cy="17%" r="3.5"/><circle cx="7%" cy="17%" r="11"/>
+  <circle cx="93%" cy="82%" r="3.5"/><circle cx="93%" cy="82%" r="12"/>
+</g>
+<g fill="none" stroke="#FF78CE" stroke-opacity=".22" stroke-width="1.5">
+  <path d="M0 1000 A280 280 0 0 1 280 720"/>
+  <path d="M940 0 A280 280 0 0 1 660 280"/>
+  <circle cx="88%" cy="13%" r="5%"/>
+  <circle cx="88%" cy="13%" r="7.5%" stroke-dasharray="2 8"/>
+</g>
+<g class="a2-hud" font-size="9" opacity=".74">
+  <text x="3%" y="5%">SSC / SYSTEM CONSTELLATION</text>
+  <text x="3%" y="97%">ARCHITECTURE² · SIGNAL MAP</text>
+  <text x="97%" y="5%" text-anchor="end" class="a2-hud-pink">PELE / SVG ENGINE</text>
+  <text x="97%" y="97%" text-anchor="end">OBSIDIAN LABS / 02</text>
+</g>
+<g fill="#D7FF9A" opacity=".7">
+  <circle cx="17%" cy="7%" r="1.5"/><circle cx="43%" cy="3%" r="1"/><circle cx="78%" cy="6%" r="1.3"/>
+  <circle cx="95%" cy="31%" r="1.5"/><circle cx="4%" cy="61%" r="1.2"/><circle cx="96%" cy="62%" r="1"/>
+  <circle cx="23%" cy="94%" r="1.3"/><circle cx="69%" cy="96%" r="1.2"/>
+</g><g class="pele-clusters"><g class="pele-cluster" data-id="INTELLIGENCE"><rect x="8" y="8" width="499.65" height="222" fill="var(--_a)" fill-opacity="0.5" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-cluster-label" fill="var(--_m)" x="120.25" y="33.6" text-anchor="middle">04 / TECHNOLOGY ORBIT</text></g><g class="pele-cluster" data-id="CORE"><rect x="1212.02" y="130.47" width="588.62" height="253.41" fill="var(--_a)" fill-opacity="0.5" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-cluster-label" fill="var(--_m)" x="1302.05" y="156.07" text-anchor="middle">03 / SERVICE CORE</text></g><g class="pele-cluster" data-id="DEVICE"><rect x="1212.02" y="427.55" width="228.94" height="254.93" fill="var(--_a)" fill-opacity="0.5" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-cluster-label" fill="var(--_m)" x="1326.5" y="453.15" text-anchor="middle">02 / ON-DEVICE SYSTEMS</text></g><g class="pele-cluster" data-id="EXPERIENCE"><rect x="555.65" y="369.67" width="282.24" height="232" fill="var(--_a)" fill-opacity="0.5" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-cluster-label" fill="var(--_m)" x="665.24" y="395.27" text-anchor="middle">01 / EXPERIENCE LAYER</text></g></g><g class="pele-edges" fill="none" stroke="var(--_l)" stroke-linecap="round"><g class="pele-edge" data-id="L_GenAI_Stack_0"><path d="M144.26,96C144.26,120 218.23,120 218.23,144"/></g><g class="pele-edge" data-id="L_TFLite_Stack_0"><path d="M394.08,96C394.08,120 320.1,120 320.1,144"/></g><g class="pele-edge" data-id="L_Android_API_0"><path d="M804.89,421.67L837.89,421.67C871.89,421.67 871.89,334.11 905.89,334.11L1068.02,334.11C1140.02,334.11 1140.02,264.53 1212.02,264.53L1245.02,264.53"/><path class="pele-marker" d="M797.89,421.67L805.89,418.31L805.89,425.03Z" fill="var(--_l)" stroke="none"/><path class="pele-marker" d="M1252.02,264.53L1244.02,267.89L1244.02,261.17Z" fill="var(--_l)" stroke="none"/></g><g class="pele-edge" data-id="L_Dashboard_API_0"><path d="M804.89,548.67L837.89,548.67C855.25,548.67 865.89,560.65 865.89,580.21C865.89,599.76 881.09,611.75 905.89,611.75L1068.02,611.75C1140.02,611.75 1140.02,280.53 1212.02,280.53L1245.02,280.53"/><path class="pele-marker" d="M797.89,548.67L805.89,545.31L805.89,552.03Z" fill="var(--_l)" stroke="none"/><path class="pele-marker" d="M1252.02,280.53L1244.02,283.89L1244.02,277.17Z" fill="var(--_l)" stroke="none"/></g><g class="pele-edge" data-id="L_Android_Room_0"><path d="M797.89,437.67L1068.02,437.67C1140.02,437.67 1140.02,512.02 1212.02,512.02L1246.16,512.02"/><path class="pele-marker" d="M1253.16,512.02L1245.16,515.38L1245.16,508.66Z" fill="var(--_l)" stroke="none"/></g><g class="pele-edge" data-id="L_Android_Work_0"><path d="M797.89,453.67L837.89,453.67C862.69,453.67 877.89,475.91 877.89,512.21C877.89,548.5 888.53,570.75 905.89,570.75L1068.02,570.75C1140.02,570.75 1140.02,629.48 1212.02,629.48L1246.16,629.48"/><path class="pele-marker" d="M1253.16,629.48L1245.16,632.84L1245.16,626.12Z" fill="var(--_l)" stroke="none"/></g><g class="pele-edge" data-id="L_API_Mongo_0"><path d="M1445.4,264.53C1455.65,264.53 1455.65,214.18 1465.9,214.18L1597.2,214.18"/><path class="pele-marker" d="M1604.2,214.18L1596.2,217.54L1596.2,210.82Z" fill="var(--_l)" stroke="none"/></g><g class="pele-edge" data-id="L_API_Auth_0"><path d="M1445.4,280.53C1518.3,280.53 1518.3,330.88 1591.2,330.88L1597.2,330.88"/><path class="pele-marker" d="M1604.2,330.88L1596.2,334.24L1596.2,327.52Z" fill="var(--_l)" stroke="none"/></g><g class="pele-edge" data-id="L_Principles_EXPERIENCE_0"><path d="M503.65,332C523.15,332 523.15,485.67 542.65,485.67L548.65,485.67" stroke-dasharray="3 4"/><path class="pele-marker" d="M555.65,485.67L547.65,489.03L547.65,482.31Z" fill="var(--_l)" stroke="none"/></g><g class="pele-edge" data-id="L_Principles_CORE_0"><path d="M503.65,316C529.65,316 529.65,248.53 555.65,248.53L1205.02,248.53" stroke-dasharray="3 4"/><path class="pele-marker" d="M1212.02,248.53L1204.02,251.89L1204.02,245.17Z" fill="var(--_l)" stroke="none"/></g></g><g class="pele-edge-labels" font-size="14"><g class="pele-edge-label" data-id="L_Android_API_0"><rect x="935.5" y="323.61" width="102.91" height="21" rx="3" fill="var(--_bg)"/><text x="986.96" y="339.01" text-anchor="middle">HTTPS / REST</text></g><g class="pele-edge-label" data-id="L_Dashboard_API_0"><rect x="935.5" y="601.25" width="102.91" height="21" rx="3" fill="var(--_bg)"/><text x="986.96" y="616.65" text-anchor="middle">HTTPS / REST</text></g><g class="pele-edge-label" data-id="L_Android_Room_0"><rect x="939.39" y="427.17" width="95.14" height="21" rx="3" fill="var(--_bg)"/><text x="986.96" y="442.57" text-anchor="middle">LOCAL DATA</text></g><g class="pele-edge-label" data-id="L_Android_Work_0"><rect x="907.89" y="560.25" width="158.14" height="21" rx="3" fill="var(--_bg)"/><text x="986.96" y="575.65" text-anchor="middle">BACKGROUND TASKS</text></g><g class="pele-edge-label" data-id="L_API_Mongo_0"><rect x="1467.9" y="203.68" width="106.8" height="21" rx="3" fill="var(--_bg)"/><text x="1521.3" y="219.08" text-anchor="middle">PERSISTENCE</text></g></g><g class="pele-nodes"><g class="pele-node pele-shape-rect" data-id="Android" transform="translate(686.77,442.67)"><rect x="-111.12" y="-33" width="222.24" height="66" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.9">ANDROID CLIENT</tspan><tspan x="0" y="16.1">Kotlin · Jetpack Compose</tspan></text></g><g class="pele-node pele-shape-rect" data-id="Dashboard" transform="translate(688.8,548.67)"><rect x="-109.09" y="-33" width="218.18" height="66" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.9">ADMIN DASHBOARD</tspan><tspan x="0" y="16.1">React · TypeScript · Vite</tspan></text></g><g class="pele-node pele-shape-cyl" data-id="Room" transform="translate(1333.41,512.02)"><path d="M-80.25,-33A80.25,11.46 0 0 1 80.25,-33V33A80.25,11.46 0 0 1 -80.25,33Z" fill="var(--_s)" stroke="var(--_b)"/><path d="M-80.25,-33A80.25,11.46 0 0 0 80.25,-33" fill="none" stroke="var(--_b)"/><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="0" y="0.83">ROOM</tspan><tspan x="0" y="21.83">Local persistence</tspan></text></g><g class="pele-node pele-shape-rect" data-id="Work" transform="translate(1336.5,629.48)"><rect x="-83.34" y="-33" width="166.67" height="66" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.9">WORKMANAGER</tspan><tspan x="0" y="16.1">Background work</tspan></text></g><g class="pele-node pele-shape-rect" data-id="API" transform="translate(1348.71,272.53)"><rect x="-96.69" y="-33" width="193.38" height="66" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.9">EXPRESS BACKEND</tspan><tspan x="0" y="16.1">Node.js · REST</tspan></text></g><g class="pele-node pele-shape-rect" data-id="Auth" transform="translate(1692.42,330.88)"><rect x="-88.22" y="-33" width="176.45" height="66" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.9">AUTHENTICATION</tspan><tspan x="0" y="16.1">API routes</tspan></text></g><g class="pele-node pele-shape-cyl" data-id="Mongo" transform="translate(1679.12,214.18)"><path d="M-74.92,-33A74.92,10.7 0 0 1 74.92,-33V33A74.92,10.7 0 0 1 -74.92,33Z" fill="var(--_s)" stroke="var(--_b)"/><path d="M-74.92,-33A74.92,10.7 0 0 0 74.92,-33" fill="none" stroke="var(--_b)"/><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="0" y="0.45">MONGODB</tspan><tspan x="0" y="21.45">Application data</tspan></text></g><g class="pele-node pele-shape-rect" data-id="GenAI" transform="translate(144.26,72)"><rect x="-116.26" y="-24" width="232.51" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-label" x="0" y="5.6" text-anchor="middle">GOOGLE GENERATIVE AI</text></g><g class="pele-node pele-shape-rect" data-id="TFLite" transform="translate(394.08,72)"><rect x="-93.57" y="-24" width="187.14" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-label" x="0" y="5.6" text-anchor="middle">TENSORFLOW LITE</text></g><g class="pele-node pele-shape-rect" data-id="Stack" transform="translate(269.17,177)"><rect x="-102.94" y="-33" width="205.87" height="66" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="0" y="-4.9">AI / IMAGE ANALYSIS</tspan><tspan x="0" y="16.1">Integration technologies</tspan></text></g><g class="pele-node pele-shape-hex" data-id="Principles" transform="translate(398.19,324)"><polygon points="-82.46,-54 82.46,-54 109.46,0 82.46,54 -82.46,54 -109.46,0" fill="var(--_s)" stroke="var(--_b)"/><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="0" y="-25.9">DESIGN INTENT</tspan><tspan x="0" y="-4.9">Local-first ·</tspan><tspan x="0" y="16.1">Privacy-conscious</tspan><tspan x="0" y="37.1">Clear user control</tspan></text></g></g></svg>
