@@ -17,33 +17,38 @@ const theme = [
   '--pele-radius:8px',
 ].join(';');
 
-const themedSvg = svg.replace(/^<svg\\b([^>]*)>/, (opening) => {
-  let root = opening;
+const rootMatch = svg.match(/^<svg\b[^>]*>/);
+if (!rootMatch) {
+  throw new Error('Pele did not return an SVG root element.');
+}
 
-  // Keep Pele's generated class and add an identifying class without duplicating attributes.
-  if (/\\bclass="([^"]*)"/.test(root)) {
-    root = root.replace(/\\bclass="([^"]*)"/, (_, classes) => `class="${classes} ssc-architecture"`);
-  } else {
-    root = root.replace(/^<svg/, '<svg class="ssc-architecture"');
-  }
+const originalRoot = rootMatch[0];
+let root = originalRoot;
 
-  // CSS variables must live on the SVG itself because GitHub embeds it as an external image.
-  if (/\\bstyle="([^"]*)"/.test(root)) {
-    root = root.replace(/\\bstyle="([^"]*)"/, (_, style) => `style="${style};${theme}"`);
-  } else {
-    root = root.replace(/^<svg/, `<svg style="${theme}"`);
-  }
+// Normalize root attributes instead of adding duplicate XML attributes.
+// Duplicate attributes make the SVG invalid and GitHub refuses to preview it.
+root = root.replace(/\sclass="[^"]*"/, '');
+root = root.replace(/\srole="[^"]*"/, '');
+root = root.replace(/\saria-label="[^"]*"/, '');
+root = root.replace(
+  /\sstyle="([^"]*)"/,
+  (_, existingStyle) => ' style="' + existingStyle + ';' + theme + '"'
+);
 
-  if (!/\\baria-label=/.test(root)) {
-    root = root.replace(/^<svg/, '<svg aria-label="Smart Storage Cleaner application architecture"');
-  }
+root = root.replace(
+  /^<svg\b/,
+  '<svg class="ssc-architecture" role="img" aria-label="Smart Storage Cleaner application architecture"'
+);
 
-  return root;
-});
+const attributeNames = [...root.matchAll(/\s([:\w-]+)=/g)].map((match) => match[1]);
+if (new Set(attributeNames).size !== attributeNames.length) {
+  throw new Error('Generated SVG contains duplicate root attributes.');
+}
 
-if (!themedSvg.startsWith('<svg') || themedSvg === svg) {
-  throw new Error('Pele returned an unexpected SVG document; refusing to write an unthemed diagram.');
+const themedSvg = root + svg.slice(originalRoot.length);
+if (!themedSvg.endsWith('</svg>')) {
+  throw new Error('Pele returned an incomplete SVG document.');
 }
 
 await writeFile(new URL('../assets/architecture.svg', import.meta.url), themedSvg, 'utf8');
-console.log('Rendered themed assets/architecture.svg with Pele.');
+console.log('Rendered valid, themed assets/architecture.svg with Pele.');
