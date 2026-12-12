@@ -1,0 +1,39 @@
+flowchart LR
+    subgraph EXPERIENCE["01 / EXPERIENCE LAYER"]
+        direction TB
+        Android["ANDROID CLIENT<br/>Kotlin · Jetpack Compose"]
+        Dashboard["ADMIN DASHBOARD<br/>React · TypeScript · Vite"]
+    end
+
+    subgraph DEVICE["02 / ON-DEVICE SYSTEMS"]
+        direction TB
+        Room[("ROOM<br/>Local persistence")]
+        Work["WORKMANAGER<br/>Background work"]
+    end
+
+    subgraph CORE["03 / SERVICE CORE"]
+        direction TB
+        API["EXPRESS BACKEND<br/>Node.js · REST"]
+        Auth["AUTHENTICATION<br/>API routes"]
+        Mongo[("MONGODB<br/>Application data")]
+    end
+
+    subgraph INTELLIGENCE["04 / TECHNOLOGY ORBIT"]
+        direction TB
+        GenAI["GOOGLE GENERATIVE AI"]
+        TFLite["TENSORFLOW LITE"]
+        Stack["AI / IMAGE ANALYSIS<br/>Integration technologies"]
+        GenAI --- Stack
+        TFLite --- Stack
+    end
+
+    Principles{{"DESIGN INTENT<br/>Local-first · Privacy-conscious<br/>Clear user control"}}
+
+    Android <-->|"HTTPS / REST"| API
+    Dashboard <-->|"HTTPS / REST"| API
+    Android -->|"LOCAL DATA"| Room
+    Android -->|"BACKGROUND TASKS"| Work
+    API -->|"PERSISTENCE"| Mongo
+    API --> Auth
+    Principles -.-> EXPERIENCE
+    Principles -.-> CORE
