@@ -21,67 +21,24 @@ The intended design emphasizes local-first storage workflows, clear user control
 
 ## Architecture
 
-The diagram below describes the application's three main components. It is written in Mermaid syntax and can be rendered as an SVG with [Pele](https://github.com/obsidianmd/pele), a small synchronous Mermaid-to-SVG renderer with no runtime dependencies. Pele targets Mermaid 12.1.0 syntax and supports theme styling through CSS variables.
+The architecture diagram is authored in Mermaid and rendered to SVG using [Pele](https://github.com/obsidianmd/pele). Pele is a small, synchronous Mermaid 12.1.0 renderer with no runtime dependencies and CSS-variable theming.
 
-```mermaid
-flowchart TB
-    subgraph Clients["Client layer"]
-        Android["Android Client<br/>Kotlin · Jetpack Compose<br/>Room · WorkManager"]
-        Admin["React Admin Dashboard<br/>Vite · TypeScript"]
-    end
+<p align="center">
+  <img src="assets/architecture.svg" alt="Smart Storage Cleaner architecture rendered with Pele" width="100%" />
+</p>
 
-    Backend["Express Backend<br/>Node.js · MongoDB<br/>Authentication · REST APIs"]
+The Mermaid source is maintained in [`assets/architecture.mmd`](assets/architecture.mmd). GitHub Actions uses Pele to regenerate the SVG whenever the source or renderer script changes.
 
-    Android <-->|"HTTPS / REST"| Backend
-    Admin <-->|"HTTPS / REST"| Backend
-```
+### Regenerate locally
 
-### Rendering Mermaid diagrams with Pele
-
-Pele can render Mermaid source into SVG without bringing in Mermaid.js:
+Install Pele and run the renderer:
 
 ```bash
-npm install pele
+npm install --no-save --package-lock=false pele
+node scripts/render-architecture.mjs
 ```
 
-For example, in a JavaScript application:
-
-```javascript
-import { render } from 'pele';
-
-const diagram = `flowchart LR
-  Android[Android Client] -->|HTTPS / REST| Backend[Express Backend]
-  Dashboard[React Dashboard] -->|HTTPS / REST| Backend
-`;
-
-const { svg } = render(diagram);
-document.querySelector('#architecture-diagram').innerHTML = svg;
-```
-
-Add the target element to the page:
-
-```html
-<div id="architecture-diagram"></div>
-```
-
-Pele's appearance can be themed with CSS custom properties:
-
-```css
-#architecture-diagram {
-  --pele-bg: #0F110E;
-  --pele-fg: #D6E6B0;
-  --pele-muted: #B2D183;
-  --pele-line: #B2D183;
-  --pele-surface: #1E211D;
-  --pele-surface-alt: #252922;
-  --pele-border: #46513A;
-  --pele-accent: #FF60BA;
-  --pele-font: sans-serif;
-  --pele-radius: 8px;
-}
-```
-
-This documents an optional rendering approach; Pele is not listed as an application dependency unless it is separately added to a project module.
+The generated SVG uses the project's Organic Obsidian palette through Pele's CSS variables.
 
 ## Repository layout
 
