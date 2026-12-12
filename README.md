@@ -21,25 +21,28 @@ The intended design emphasizes local-first storage workflows, clear user control
 
 ## Architecture
 
-```text
-┌──────────────────────────┐
-│  React Admin Dashboard   │
-│  Vite · TypeScript       │
-└────────────┬─────────────┘
-             │ HTTPS / REST
-             ▼
-┌──────────────────────────┐
-│  Express Backend         │
-│  Node.js · MongoDB       │
-│  Authentication / APIs  │
-└────────────▲─────────────┘
-             │ HTTPS / REST
-             │
-┌────────────┴─────────────┐
-│  Android Client          │
-│  Kotlin · Compose        │
-│  Room · WorkManager      │
-└──────────────────────────┘
+The diagram below shows how the Android client, backend, and admin dashboard relate. Pelé is included as a small illustrative example node in the Mermaid flow, separate from the application's technical services.
+
+```mermaid
+flowchart TB
+    subgraph Clients["Client layer"]
+        Android["Android Client<br/>Kotlin · Jetpack Compose<br/>Room · WorkManager"]
+        Admin["React Admin Dashboard<br/>Vite · TypeScript"]
+    end
+
+    Backend["Express Backend<br/>Node.js · MongoDB<br/>Authentication · REST APIs"]
+
+    Android <-->|"HTTPS / REST"| Backend
+    Admin <-->|"HTTPS / REST"| Backend
+
+    Pele["Pelé<br/>Illustrative example"] -. "example reference" .-> Admin
+
+    classDef client fill:#1E211D,stroke:#B2D183,color:#D6E6B0
+    classDef service fill:#0F110E,stroke:#FF60BA,color:#FFFFFF
+    classDef example fill:#1E211D,stroke:#D6E6B0,color:#D6E6B0,stroke-dasharray: 4 3
+    class Android,Admin client
+    class Backend service
+    class Pele example
 ```
 
 ## Repository layout
